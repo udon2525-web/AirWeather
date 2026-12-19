@@ -1,3 +1,1 @@
-AirWeather V5.0
-Upload all 7 files to existing GitHub Pages root.
-Air4Thai direct HTTPS fetch is experimental: CORS/TLS may block access. Open-Meteo remains available independently. Station radius 50 km; Thai AQI accepted only when timestamp is within 3 hours. Official links are not API integrations. No keys or proxy. Check provider terms before public redistribution.
+V5.1: Upload only the seven original web files to GitHub. Code.gs goes into a new Google Apps Script project. Deploy as Web app, execute as Me, access Anyone (if permitted). Open /exec and check stations JSON. Paste /exec URL in app Proxy settings on each device. Direct fallback and cached station data up to 24h; cached AQI not treated as live. API/CORS and deployment not tested live.
