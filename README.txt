@@ -1,7 +1,3 @@
-AirWeather V4.0.0 — Auto Update Manager
-อัปโหลดทั้ง 7 ไฟล์ทับใน GitHub Pages เดิม (main / root) รวม version.json ใหม่
-จาก V3 ให้เปิดเว็บออนไลน์ รีเฟรช แล้วกดอัปเดตเมื่อพบ หรือปิดทุกแท็บและหน้าต่าง PWA แล้วเปิดใหม่
-ตรวจสอบทุก 5 นาทีขณะเปิดแอป และเมื่อกลับมาออนไลน์ ตั้งติดตั้งอัตโนมัติได้ (ค่าเริ่มต้นปิด)
-รุ่นถัดไปต้องแก้ VERSION และข้อความเวอร์ชันใน index.html, version.json และ CACHE ใน sw.js ให้ตรงกัน และอัปโหลดพร้อมกัน
-ข้อมูลออฟไลน์เดิมยังใช้คีย์เดิม ไม่ลบ localStorage; การแจ้งเตือนสภาพอากาศยังทำงานเฉพาะเมื่อเปิดแอป
-ข้อมูลจาก Open-Meteo/CAMS เป็นแบบจำลอง ไม่ใช่การตรวจวัดจริง เรดาร์ต้องออนไลน์ เกณฑ์แคมป์ไม่รับรองความปลอดภัย
+AirWeather V5.0
+Upload all 7 files to existing GitHub Pages root.
+Air4Thai direct HTTPS fetch is experimental: CORS/TLS may block access. Open-Meteo remains available independently. Station radius 50 km; Thai AQI accepted only when timestamp is within 3 hours. Official links are not API integrations. No keys or proxy. Check provider terms before public redistribution.
